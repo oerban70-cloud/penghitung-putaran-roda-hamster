@@ -6,6 +6,7 @@ hitungan satu putaran lewat interrupt. LCD menampilkan jumlah putaran,
 jarak tempuh, dan kecepatan sesaat. Pagi hari tinggal baca angkanya.
 
 Video: https://youtube.com/shorts/pVtA_FoBe5M
+Video tutorial lengkap: https://www.youtube.com/watch?v=zcPOR0DVveU
 
 ## Cara kerja
 
