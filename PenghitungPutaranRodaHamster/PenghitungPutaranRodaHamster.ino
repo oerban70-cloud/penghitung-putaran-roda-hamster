@@ -1,4 +1,8 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/pVtA_FoBe5M
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+/*
  * Penghitung Putaran Roda Hamster — ESP32 + sensor Hall A3144 + LCD I2C
  *
  * Satu magnet kecil ditempel di roda hamster. Tiap magnet melewati
