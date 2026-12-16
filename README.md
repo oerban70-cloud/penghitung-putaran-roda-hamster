@@ -5,7 +5,7 @@ di roda hamster. Tiap magnet melewati sensor Hall A3144, ESP32 menambah
 hitungan satu putaran lewat interrupt. LCD menampilkan jumlah putaran,
 jarak tempuh, dan kecepatan sesaat. Pagi hari tinggal baca angkanya.
 
-Video: link menyusul setelah upload
+Video: https://youtube.com/shorts/pVtA_FoBe5M
 
 ## Cara kerja
 
